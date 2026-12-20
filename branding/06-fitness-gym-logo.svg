@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#141414'/>
+<g transform='translate(600,310)'>
+  <rect x='-170' y='-25' width='60' height='50' fill='#F04A2A'/>
+  <rect x='-110' y='-55' width='35' height='110' fill='#F5F5F5'/>
+  <rect x='-75' y='-15' width='150' height='30' rx='6' fill='#F5F5F5'/>
+  <rect x='75' y='-55' width='35' height='110' fill='#F5F5F5'/>
+  <rect x='110' y='-25' width='60' height='50' fill='#F04A2A'/>
+</g>
+<text x='600' y='560' text-anchor='middle' font-size='84' font-family='Arial Black,Arial' fill='#F5F5F5' letter-spacing='10'>IRON FIT</text>
+<text x='600' y='615' text-anchor='middle' font-size='20' font-family='Arial' fill='#F04A2A' letter-spacing='16'>FITNESS STUDIO</text>
+</svg>

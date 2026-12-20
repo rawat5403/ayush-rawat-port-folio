@@ -1,0 +1,15 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#F7F7F5'/>
+<g transform='translate(600,310)'>
+  <circle cx='0' cy='0' r='120' fill='none' stroke='#1A1A1A' stroke-width='5'/>
+  <circle cx='0' cy='0' r='85' fill='none' stroke='#1A1A1A' stroke-width='2'/>
+  <circle cx='0' cy='0' r='45' fill='none' stroke='#888' stroke-width='2'/>
+  <circle cx='25' cy='-25' r='12' fill='#1A1A1A'/>
+  <line x1='-140' y1='0' x2='-100' y2='0' stroke='#1A1A1A' stroke-width='4'/>
+  <line x1='100' y1='0' x2='140' y2='0' stroke='#1A1A1A' stroke-width='4'/>
+  <line x1='0' y1='-140' x2='0' y2='-100' stroke='#1A1A1A' stroke-width='4'/>
+  <line x1='0' y1='100' x2='0' y2='140' stroke='#1A1A1A' stroke-width='4'/>
+</g>
+<text x='600' y='575' text-anchor='middle' font-size='62' font-family='Arial' fill='#1A1A1A' letter-spacing='14' font-weight='700'>LENSCRAFT</text>
+<text x='600' y='625' text-anchor='middle' font-size='18' font-family='Arial' fill='#777' letter-spacing='14'>PHOTOGRAPHY STUDIO</text>
+</svg>

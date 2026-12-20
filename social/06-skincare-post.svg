@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<rect width='1080' height='1080' fill='#F8F1EE'/>
+<ellipse cx='820' cy='300' rx='220' ry='180' fill='#EEDDD6'/>
+<text x='90' y='150' font-size='28' font-family='Arial' fill='#A06A6A' letter-spacing='10'>NATURAL BEAUTY</text>
+<text x='90' y='310' font-size='98' font-family='Georgia,serif' fill='#5A3434'>Glow</text>
+<text x='90' y='420' font-size='98' font-family='Georgia,serif' fill='#C48B8B'>Naturally</text>
+<text x='90' y='500' font-size='30' font-family='Arial' fill='#7A5A5A'>Vitamin C Serum for radiant skin</text>
+<rect x='90' y='580' width='240' height='72' rx='36' fill='#C48B8B'/>
+<text x='210' y='627' text-anchor='middle' font-size='26' font-family='Arial Black,Arial' fill='#fff' letter-spacing='2'>SHOP NOW</text>
+<g transform='translate(760,620)'>
+  <rect x='-70' y='-180' width='140' height='260' rx='40' fill='#F6D7D2' stroke='#D8AFA8' stroke-width='4'/>
+  <rect x='-35' y='-250' width='70' height='80' rx='10' fill='#EBC9C2' stroke='#D8AFA8' stroke-width='4'/>
+  <rect x='-25' y='-290' width='50' height='45' rx='8' fill='#D8AFA8'/>
+  <text x='0' y='-40' text-anchor='middle' font-size='20' font-family='Arial' fill='#8A5A5A' letter-spacing='4'>VITAMIN C</text>
+  <text x='0' y='10' text-anchor='middle' font-size='36' font-family='Georgia,serif' fill='#6A3E3E'>SERUM</text>
+</g>
+</svg>

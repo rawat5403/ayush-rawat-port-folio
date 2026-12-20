@@ -1,0 +1,20 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<defs><linearGradient id='bg1' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#FFB347'/><stop offset='100%' stop-color='#FF5A2B'/></linearGradient></defs>
+<rect width='1080' height='1080' fill='url(#bg1)'/>
+<circle cx='760' cy='520' r='300' fill='#FFF3E0' opacity='0.2'/>
+<text x='80' y='140' font-size='28' font-family='Arial Black,Arial' fill='#FFF3E0' letter-spacing='8'>BURGER WEEK</text>
+<text x='80' y='320' font-size='110' font-family='Arial Black,Arial' fill='#FFFFFF'>CRISPY</text>
+<text x='80' y='430' font-size='110' font-family='Arial Black,Arial' fill='#3A1200'>BURGER</text>
+<text x='80' y='510' font-size='34' font-family='Arial' fill='#FFF3E0'>Double patty - Extra cheese - Fresh fries</text>
+<rect x='80' y='590' width='260' height='80' rx='40' fill='#3A1200'/>
+<text x='210' y='642' text-anchor='middle' font-size='30' font-family='Arial Black,Arial' fill='#FFFFFF' letter-spacing='2'>ORDER NOW</text>
+<text x='80' y='760' font-size='90' font-family='Arial Black,Arial' fill='#FFFFFF'>50% OFF</text>
+<text x='80' y='810' font-size='24' font-family='Arial' fill='#FFF3E0' letter-spacing='4'>ON YOUR FIRST ORDER</text>
+<g transform='translate(760,560)'>
+  <ellipse cx='0' cy='-90' rx='210' ry='60' fill='#F6C46A'/>
+  <rect x='-200' y='-60' width='400' height='30' rx='10' fill='#7AC943'/>
+  <rect x='-210' y='-30' width='420' height='55' rx='20' fill='#6B3A1F'/>
+  <rect x='-200' y='25' width='400' height='28' rx='10' fill='#FFD54A'/>
+  <ellipse cx='0' cy='70' rx='210' ry='55' fill='#F2BE63'/>
+</g>
+</svg>

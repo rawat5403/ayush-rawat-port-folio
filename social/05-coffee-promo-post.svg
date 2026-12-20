@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<rect width='1080' height='1080' fill='#2C1B14'/>
+<circle cx='760' cy='540' r='330' fill='#3A251B'/>
+<text x='90' y='150' font-size='28' font-family='Arial' fill='#D7B08A' letter-spacing='10'>COFFEE HOUSE</text>
+<text x='90' y='320' font-size='100' font-family='Georgia,serif' fill='#F6EBDD'>Fresh</text>
+<text x='90' y='430' font-size='100' font-family='Georgia,serif' fill='#D7B08A'>Coffee</text>
+<text x='90' y='520' font-size='30' font-family='Arial' fill='#E8D7C3'>Start your day with the perfect brew</text>
+<text x='90' y='620' font-size='64' font-family='Arial Black,Arial' fill='#F6EBDD'>BUY 1 GET 1</text>
+<rect x='90' y='680' width='260' height='74' rx='8' fill='#D7B08A'/>
+<text x='220' y='729' text-anchor='middle' font-size='26' font-family='Arial Black,Arial' fill='#2C1B14' letter-spacing='2'>VISIT TODAY</text>
+<g transform='translate(760,560)'>
+  <path d='M-120 40 h240 v40 a120 120 0 0 1 -240 0 z' fill='#F0E2D2'/>
+  <path d='M120 60 h40 a50 50 0 0 1 0 100 h-50' fill='none' stroke='#F0E2D2' stroke-width='16'/>
+  <ellipse cx='0' cy='40' rx='120' ry='28' fill='#E6D2BE'/>
+  <ellipse cx='0' cy='40' rx='95' ry='18' fill='#6B3F2A'/>
+  <path d='M-50 -40 q20-40 0-80 M0 -30 q20-40 0-80 M50 -40 q20-40 0-80' fill='none' stroke='#D7B08A' stroke-width='8' stroke-linecap='round'/>
+</g>
+</svg>

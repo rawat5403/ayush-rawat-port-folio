@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<rect width='1080' height='1080' fill='#F4EFEA'/>
+<rect x='650' y='0' width='430' height='1080' fill='#DDD2C6'/>
+<text x='90' y='150' font-size='28' font-family='Arial' fill='#7A6A5A' letter-spacing='10'>HOME DECOR</text>
+<text x='90' y='320' font-size='96' font-family='Georgia,serif' fill='#3D2F26'>Modern</text>
+<text x='90' y='430' font-size='96' font-family='Georgia,serif' fill='#A06A43'>Furniture</text>
+<text x='90' y='520' font-size='30' font-family='Arial' fill='#6A5A4A'>Make your living room beautiful</text>
+<text x='90' y='620' font-size='54' font-family='Arial Black,Arial' fill='#3D2F26'>UP TO 35% OFF</text>
+<rect x='90' y='690' width='260' height='74' rx='6' fill='#A06A43'/>
+<text x='220' y='738' text-anchor='middle' font-size='26' font-family='Arial Black,Arial' fill='#fff' letter-spacing='2'>SHOP NOW</text>
+<g transform='translate(760,700)'>
+  <rect x='-220' y='-40' width='320' height='120' rx='20' fill='#C9A07A'/>
+  <rect x='-200' y='-120' width='120' height='100' rx='18' fill='#D8B896'/>
+  <rect x='-60' y='-120' width='120' height='100' rx='18' fill='#D8B896'/>
+  <rect x='-190' y='80' width='20' height='80' fill='#7A5A45'/>
+  <rect x='60' y='80' width='20' height='80' fill='#7A5A45'/>
+</g>
+</svg>

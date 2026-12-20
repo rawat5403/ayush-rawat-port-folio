@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#FFF8EC'/>
+<circle cx='520' cy='300' r='90' fill='#FFB703' opacity='0.9'/>
+<circle cx='660' cy='300' r='90' fill='#FB8500' opacity='0.85'/>
+<path d='M590 220 C640 220 680 260 680 310 C680 370 630 410 590 450 C550 410 500 370 500 310 C500 260 540 220 590 220Z' fill='#FF6B6B' opacity='0.9'/>
+<text x='600' y='585' text-anchor='middle' font-size='72' font-family='Arial Black,Arial' fill='#E85D4A' letter-spacing='4'>HAPPY KIDS</text>
+<text x='600' y='640' text-anchor='middle' font-size='22' font-family='Arial' fill='#8A6A4A' letter-spacing='12'>TOY STORE BRANDING</text>
+</svg>

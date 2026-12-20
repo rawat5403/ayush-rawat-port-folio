@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<defs><linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#7ED8F7'/><stop offset='100%' stop-color='#DFF6FF'/></linearGradient></defs>
+<rect width='1080' height='1080' fill='url(#sky)'/>
+<circle cx='820' cy='220' r='90' fill='#FFD166'/>
+<path d='M0 760 C150 700 260 700 420 760 C580 820 700 820 860 760 C960 720 1040 730 1080 750 L1080 1080 L0 1080 Z' fill='#2E9CCA'/>
+<path d='M0 860 C180 820 320 830 500 870 C700 920 860 900 1080 850 L1080 1080 L0 1080 Z' fill='#1F7EA8'/>
+<text x='90' y='160' font-size='30' font-family='Arial' fill='#0A4D68' letter-spacing='10'>TRAVEL PACKAGE</text>
+<text x='90' y='300' font-size='110' font-family='Georgia,serif' fill='#083B52'>Explore</text>
+<text x='90' y='420' font-size='110' font-family='Georgia,serif' fill='#0A7AA6'>Maldives</text>
+<text x='90' y='500' font-size='30' font-family='Arial' fill='#24566E'>3 Nights / 4 Days - Flights + Hotel</text>
+<rect x='90' y='560' width='280' height='76' rx='10' fill='#083B52'/>
+<text x='230' y='610' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#FFFFFF' letter-spacing='2'>BOOK NOW</text>
+<text x='420' y='610' font-size='46' font-family='Arial Black,Arial' fill='#083B52'>Rs.24,999</text>
+</svg>
