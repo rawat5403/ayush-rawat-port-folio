@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<rect width='1080' height='1080' fill='#F5F5F5'/>
+<text x='540' y='170' text-anchor='middle' font-size='170' font-family='Arial Black,Arial' fill='#EAEAEA' letter-spacing='10'>SNEAKER</text>
+<rect x='90' y='90' width='900' height='900' fill='none' stroke='#111' stroke-width='2'/>
+<text x='120' y='150' font-size='26' font-family='Arial' fill='#111' letter-spacing='10'>NEW ARRIVAL</text>
+<text x='120' y='860' font-size='96' font-family='Arial Black,Arial' fill='#111'>AIR FLEX</text>
+<text x='120' y='920' font-size='30' font-family='Arial' fill='#666'>Running Shoes Collection</text>
+<text x='860' y='920' text-anchor='end' font-size='54' font-family='Arial Black,Arial' fill='#FF3B30'>Rs.2499</text>
+<g transform='translate(540,520) rotate(-12)'>
+  <path d='M-260 40 C-260 -10 -180 -40 -80 -40 L40 -40 L140 -90 L260 -90 C320 -90 340 -40 320 20 L280 70 C220 100 120 120 -40 120 C-180 120 -260 100 -260 40Z' fill='#FFFFFF' stroke='#111' stroke-width='6'/>
+  <path d='M-120 -40 L-60 20 L20 20 L90 -90' fill='none' stroke='#111' stroke-width='5'/>
+  <path d='M-200 30 L260 30' fill='none' stroke='#111' stroke-width='4'/>
+</g>
+<circle cx='850' cy='260' r='90' fill='#FF3B30'/>
+<text x='850' y='250' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#fff'>NEW</text>
+<text x='850' y='285' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#fff'>DROP</text>
+</svg>

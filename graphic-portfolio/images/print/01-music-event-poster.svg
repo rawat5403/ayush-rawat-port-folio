@@ -1,0 +1,13 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<defs><linearGradient id='m1' x1='0' y1='0' x2='0.5' y2='1'><stop offset='0%' stop-color='#2A0A4A'/><stop offset='100%' stop-color='#0A0614'/></linearGradient></defs>
+<rect width='900' height='1200' fill='url(#m1)'/>
+<circle cx='450' cy='420' r='260' fill='none' stroke='#FF4FD8' stroke-width='3'/>
+<circle cx='450' cy='420' r='210' fill='none' stroke='#7B5CFF' stroke-width='2'/>
+<path d='M300 520 C350 450 420 560 470 480 C520 400 590 520 640 440' fill='none' stroke='#FF4FD8' stroke-width='5'/>
+<text x='450' y='120' text-anchor='middle' font-size='26' font-family='Arial' fill='#E6D7FF' letter-spacing='14'>LIVE MUSIC EVENT</text>
+<text x='450' y='820' text-anchor='middle' font-size='120' font-family='Arial Black,Arial' fill='#FFFFFF'>NIGHT</text>
+<text x='450' y='930' text-anchor='middle' font-size='120' font-family='Arial Black,Arial' fill='#FF4FD8'>BEAT</text>
+<text x='450' y='1015' text-anchor='middle' font-size='28' font-family='Arial' fill='#E6D7FF' letter-spacing='6'>SAT 25 DEC - 8:00 PM - DELHI ARENA</text>
+<rect x='280' y='1065' width='340' height='60' rx='4' fill='#FF4FD8'/>
+<text x='450' y='1105' text-anchor='middle' font-size='24' font-family='Arial Black,Arial' fill='#1A0525' letter-spacing='4'>BOOK TICKETS</text>
+</svg>

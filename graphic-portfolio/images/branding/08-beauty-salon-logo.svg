@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#FBF6F5'/>
+<circle cx='600' cy='300' r='110' fill='none' stroke='#D7B7A3' stroke-width='2'/>
+<text x='600' y='335' text-anchor='middle' font-size='120' font-family='Georgia,serif' fill='#8C5E58' font-style='italic'>B</text>
+<path d='M430 300 C470 220 530 220 560 280 S650 380 770 300' fill='none' stroke='#D7B7A3' stroke-width='2'/>
+<text x='600' y='560' text-anchor='middle' font-size='62' font-family='Georgia,serif' fill='#5A3A37' letter-spacing='10'>BLOOM BEAUTY</text>
+<text x='600' y='615' text-anchor='middle' font-size='18' font-family='Arial' fill='#A07C76' letter-spacing='16'>SALON &amp; SKINCARE</text>
+</svg>

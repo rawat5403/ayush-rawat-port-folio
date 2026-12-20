@@ -1,0 +1,10 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#F6F0E8'/>
+<circle cx='600' cy='330' r='140' fill='none' stroke='#5C3A21' stroke-width='6'/>
+<circle cx='600' cy='330' r='120' fill='none' stroke='#C47A3A' stroke-width='2'/>
+<path d='M545 360 h90 a25 25 0 0 1 0 50 h-10 a35 35 0 0 1-70 0 h-10 a25 25 0 0 1 0-50z' fill='none' stroke='#5C3A21' stroke-width='6'/>
+<path d='M575 300 q10-25 0-50 M600 295 q10-25 0-50 M625 300 q10-25 0-50' fill='none' stroke='#C47A3A' stroke-width='5' stroke-linecap='round'/>
+<text x='600' y='560' text-anchor='middle' font-size='72' font-family='Georgia,serif' fill='#3B2314' letter-spacing='10'>BREW HAVEN</text>
+<text x='600' y='610' text-anchor='middle' font-size='20' font-family='Arial' fill='#7A5A3A' letter-spacing='12'>ROASTED COFFEE CO.</text>
+<line x1='420' y1='650' x2='780' y2='650' stroke='#C47A3A' stroke-width='2'/>
+</svg>

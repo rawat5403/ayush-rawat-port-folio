@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<rect width='900' height='1200' fill='#2B3A2E'/>
+<rect x='50' y='50' width='800' height='1100' fill='none' stroke='#D8C9A7' stroke-width='2'/>
+<text x='450' y='150' text-anchor='middle' font-size='24' font-family='Arial' fill='#D8C9A7' letter-spacing='14'>THE GREEN KITCHEN</text>
+<text x='450' y='280' text-anchor='middle' font-size='100' font-family='Georgia,serif' fill='#F4EBDD'>Special</text>
+<text x='450' y='390' text-anchor='middle' font-size='100' font-family='Georgia,serif' fill='#D8C9A7'>Menu</text>
+<line x1='250' y1='440' x2='650' y2='440' stroke='#D8C9A7' stroke-width='1.5'/>
+<text x='150' y='560' font-size='40' font-family='Georgia,serif' fill='#F4EBDD'>Paneer Tikka</text><text x='750' y='560' text-anchor='end' font-size='34' font-family='Arial' fill='#D8C9A7'>Rs.249</text>
+<text x='150' y='640' font-size='40' font-family='Georgia,serif' fill='#F4EBDD'>Veg Biryani</text><text x='750' y='640' text-anchor='end' font-size='34' font-family='Arial' fill='#D8C9A7'>Rs.299</text>
+<text x='150' y='720' font-size='40' font-family='Georgia,serif' fill='#F4EBDD'>Masala Dosa</text><text x='750' y='720' text-anchor='end' font-size='34' font-family='Arial' fill='#D8C9A7'>Rs.179</text>
+<text x='150' y='800' font-size='40' font-family='Georgia,serif' fill='#F4EBDD'>Cold Coffee</text><text x='750' y='800' text-anchor='end' font-size='34' font-family='Arial' fill='#D8C9A7'>Rs.149</text>
+<rect x='180' y='980' width='540' height='80' rx='4' fill='#D8C9A7'/>
+<text x='450' y='1032' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#2B3A2E' letter-spacing='3'>ORDER NOW | HOME DELIVERY</text>
+</svg>

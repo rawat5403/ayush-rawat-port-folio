@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1200' height='900' viewBox='0 0 1200 900'>
+<rect width='1200' height='900' fill='#3A1D12'/>
+<circle cx='600' cy='320' r='150' fill='none' stroke='#E3B04B' stroke-width='4'/>
+<circle cx='600' cy='320' r='132' fill='none' stroke='#E3B04B' stroke-width='1.5'/>
+<path d='M560 390 L560 260 M600 390 L600 240 M640 390 L640 260' stroke='#F4E7D0' stroke-width='8' stroke-linecap='round'/>
+<path d='M540 260 Q560 230 580 260 Q600 230 620 260 Q640 230 660 260' fill='none' stroke='#E3B04B' stroke-width='4'/>
+<text x='600' y='585' text-anchor='middle' font-size='68' font-family='Georgia,serif' fill='#F4E7D0' letter-spacing='8'>SPICE HOUSE</text>
+<text x='600' y='635' text-anchor='middle' font-size='20' font-family='Arial' fill='#E3B04B' letter-spacing='14'>INDIAN RESTAURANT</text>
+</svg>

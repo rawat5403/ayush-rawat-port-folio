@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<defs><linearGradient id='pf' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#1C1B2A'/><stop offset='100%' stop-color='#3A2E4A'/></linearGradient></defs>
+<rect width='900' height='1200' fill='url(#pf)'/>
+<circle cx='450' cy='520' r='260' fill='#C9A86A' opacity='0.08'/>
+<text x='450' y='120' text-anchor='middle' font-size='26' font-family='Arial' fill='#D8C9A7' letter-spacing='16'>LUXURY FRAGRANCE</text>
+<g transform='translate(450,500)'>
+  <rect x='-70' y='-20' width='140' height='200' rx='18' fill='#2A2435' stroke='#C9A86A' stroke-width='3'/>
+  <rect x='-30' y='-90' width='60' height='80' rx='6' fill='#3A3248' stroke='#C9A86A' stroke-width='3'/>
+  <rect x='-18' y='-130' width='36' height='45' rx='4' fill='#C9A86A'/>
+  <text x='0' y='80' text-anchor='middle' font-size='24' font-family='Georgia,serif' fill='#D8C9A7' letter-spacing='6'>NOIR</text>
+  <text x='0' y='115' text-anchor='middle' font-size='12' font-family='Arial' fill='#AFA18A' letter-spacing='6'>EAU DE PARFUM</text>
+</g>
+<text x='450' y='860' text-anchor='middle' font-size='92' font-family='Georgia,serif' fill='#F3ECD9'>NOIR</text>
+<text x='450' y='930' text-anchor='middle' font-size='30' font-family='Arial' fill='#D8C9A7' letter-spacing='6'>The Scent of Confidence</text>
+<text x='450' y='1020' text-anchor='middle' font-size='46' font-family='Arial Black,Arial' fill='#C9A86A'>LAUNCH OFFER 20% OFF</text>
+</svg>

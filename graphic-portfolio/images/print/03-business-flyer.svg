@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<rect width='900' height='1200' fill='#F5F8FB'/>
+<rect x='0' y='0' width='900' height='360' fill='#163A5F'/>
+<rect x='620' y='0' width='280' height='360' fill='#1F5C8A'/>
+<text x='70' y='110' font-size='26' font-family='Arial' fill='#A9C7E6' letter-spacing='10'>BUSINESS SOLUTIONS</text>
+<text x='70' y='220' font-size='92' font-family='Arial Black,Arial' fill='#FFFFFF'>GROW</text>
+<text x='70' y='320' font-size='92' font-family='Arial Black,Arial' fill='#7DD3FC'>YOUR BRAND</text>
+<g transform='translate(700,520)'>
+  <rect x='-120' y='60' width='60' height='140' fill='#D7E7F5'/><rect x='-40' y='0' width='60' height='200' fill='#7DD3FC'/><rect x='40' y='-60' width='60' height='260' fill='#1F5C8A'/>
+</g>
+<text x='70' y='520' font-size='38' font-family='Arial' fill='#163A5F'>We help your business with:</text>
+<text x='90' y='600' font-size='30' font-family='Arial' fill='#3E5F7A'>- Brand Identity &amp; Logo Design</text>
+<text x='90' y='660' font-size='30' font-family='Arial' fill='#3E5F7A'>- Social Media Marketing</text>
+<text x='90' y='720' font-size='30' font-family='Arial' fill='#3E5F7A'>- Print &amp; Promotional Design</text>
+<rect x='70' y='980' width='760' height='110' rx='8' fill='#163A5F'/>
+<text x='450' y='1048' text-anchor='middle' font-size='30' font-family='Arial' fill='#FFFFFF'>Contact: ra5403677@gmail.com | +91 8171681500</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<rect width='1080' height='1080' fill='#111111'/>
+<polygon points='700,0 1080,0 1080,1080 520,1080' fill='#C6F135' opacity='0.12'/>
+<text x='90' y='180' font-size='30' font-family='Arial Black,Arial' fill='#C6F135' letter-spacing='10'>IRONCORE GYM</text>
+<text x='90' y='360' font-size='120' font-family='Arial Black,Arial' fill='#FFFFFF'>BUILD</text>
+<text x='90' y='480' font-size='120' font-family='Arial Black,Arial' fill='#C6F135'>YOUR</text>
+<text x='90' y='600' font-size='120' font-family='Arial Black,Arial' fill='#FFFFFF'>BODY</text>
+<text x='90' y='700' font-size='30' font-family='Arial' fill='#BBBBBB'>Join today &amp; get 1 month free training</text>
+<rect x='90' y='760' width='320' height='78' rx='6' fill='#C6F135'/>
+<text x='250' y='811' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#111' letter-spacing='3'>JOIN NOW</text>
+<g transform='translate(800,620)' stroke='#C6F135' stroke-width='10' fill='none'>
+  <circle cx='-90' cy='-120' r='35'/><path d='M-90 -85 L-90 40 L-140 140 M-90 40 L-40 140 M-140 -20 L-40 -20'/>
+  <circle cx='110' cy='-90' r='30'/><path d='M110 -60 L110 60 L70 150 M110 60 L150 150 M70 10 L150 -30'/>
+  <line x1='-40' y1='-20' x2='70' y2='10' stroke-width='14'/>
+</g>
+</svg>

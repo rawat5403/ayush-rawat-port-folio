@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<rect width='900' height='1200' fill='#F3EEE9'/>
+<rect x='450' y='0' width='450' height='1200' fill='#E8DDD3'/>
+<text x='70' y='140' font-size='24' font-family='Arial' fill='#7A6A60' letter-spacing='16'>AURE VOGUE PRESENTS</text>
+<text x='70' y='360' font-size='120' font-family='Georgia,serif' fill='#2A2422'>FASH</text>
+<text x='70' y='480' font-size='120' font-family='Georgia,serif' fill='#2A2422'>ION</text>
+<text x='70' y='600' font-size='120' font-family='Georgia,serif' fill='#B08968'>WEEK</text>
+<line x1='70' y1='670' x2='340' y2='670' stroke='#2A2422' stroke-width='2'/>
+<text x='70' y='750' font-size='30' font-family='Arial' fill='#5A4A42'>Spring Collection 2026</text>
+<text x='70' y='810' font-size='28' font-family='Arial' fill='#5A4A42'>New Delhi - 18 April - 6 PM</text>
+<g transform='translate(660,700)' fill='none' stroke='#2A2422' stroke-width='3'>
+  <circle cx='0' cy='-220' r='35'/>
+  <path d='M0 -185 L0 -20 L-60 180 M0 -20 L60 180 M-70 -100 L0 -60 L70 -120'/>
+  <path d='M-40 -10 L0 120 L40 -10' />
+</g>
+<rect x='70' y='980' width='300' height='70' fill='#2A2422'/>
+<text x='220' y='1026' text-anchor='middle' font-size='24' font-family='Arial' fill='#F3EEE9' letter-spacing='6'>GET PASS</text>
+</svg>

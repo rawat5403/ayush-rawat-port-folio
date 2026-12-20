@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1080' height='1080' viewBox='0 0 1080 1080'>
+<defs><linearGradient id='hp' x1='0' y1='0' x2='1' y2='1'><stop offset='0%' stop-color='#0B1020'/><stop offset='100%' stop-color='#1D2B53'/></linearGradient></defs>
+<rect width='1080' height='1080' fill='url(#hp)'/>
+<circle cx='780' cy='520' r='280' fill='#00D1FF' opacity='0.08'/>
+<text x='90' y='150' font-size='28' font-family='Arial' fill='#7DD3FC' letter-spacing='10'>PREMIUM SOUND</text>
+<text x='90' y='320' font-size='100' font-family='Arial Black,Arial' fill='#FFFFFF'>FEEL</text>
+<text x='90' y='430' font-size='100' font-family='Arial Black,Arial' fill='#00D1FF'>THE BEAT</text>
+<text x='90' y='520' font-size='30' font-family='Arial' fill='#BFD7EA'>Wireless Headphones - Noise Canceling</text>
+<text x='90' y='640' font-size='56' font-family='Arial Black,Arial' fill='#FFFFFF'>Rs.3,999</text>
+<rect x='90' y='700' width='260' height='76' rx='10' fill='#00D1FF'/>
+<text x='220' y='750' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#08111F'>BUY NOW</text>
+<g transform='translate(780,520)' fill='none' stroke='#EAF6FF' stroke-width='14'>
+  <path d='M-150 60 L-150 -20 A150 150 0 0 1 150 -20 L150 60'/>
+  <rect x='-190' y='60' width='70' height='140' rx='25' fill='#111827' stroke='#00D1FF'/>
+  <rect x='120' y='60' width='70' height='140' rx='25' fill='#111827' stroke='#00D1FF'/>
+</g>
+</svg>
