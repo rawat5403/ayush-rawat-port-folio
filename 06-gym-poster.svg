@@ -1,0 +1,12 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<rect width='900' height='1200' fill='#101010'/>
+<polygon points='0,0 900,0 900,500 0,700' fill='#D6FF3F' opacity='0.12'/>
+<text x='70' y='120' font-size='28' font-family='Arial Black,Arial' fill='#D6FF3F' letter-spacing='10'>POWER HOUSE GYM</text>
+<text x='70' y='320' font-size='130' font-family='Arial Black,Arial' fill='#FFFFFF'>NO</text>
+<text x='70' y='450' font-size='130' font-family='Arial Black,Arial' fill='#D6FF3F'>PAIN</text>
+<text x='70' y='580' font-size='130' font-family='Arial Black,Arial' fill='#FFFFFF'>NO</text>
+<text x='70' y='710' font-size='130' font-family='Arial Black,Arial' fill='#D6FF3F'>GAIN</text>
+<rect x='70' y='900' width='340' height='80' rx='6' fill='#D6FF3F'/>
+<text x='240' y='952' text-anchor='middle' font-size='28' font-family='Arial Black,Arial' fill='#111' letter-spacing='2'>JOIN TODAY</text>
+<text x='70' y='1060' font-size='28' font-family='Arial' fill='#FFFFFF'>Call: +91 8171681500</text>
+</svg>

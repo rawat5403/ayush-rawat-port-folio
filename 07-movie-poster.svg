@@ -1,0 +1,9 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<defs><linearGradient id='mv' x1='0' y1='0' x2='0' y2='1'><stop offset='0%' stop-color='#1A1A2E'/><stop offset='100%' stop-color='#050508'/></linearGradient></defs>
+<rect width='900' height='1200' fill='url(#mv)'/>
+<path d='M450 180 L500 360 L690 360 L540 470 L600 650 L450 540 L300 650 L360 470 L210 360 L400 360 Z' fill='none' stroke='#D4AF37' stroke-width='3'/>
+<text x='450' y='120' text-anchor='middle' font-size='24' font-family='Arial' fill='#D4AF37' letter-spacing='16'>A FILM BY AR STUDIOS</text>
+<text x='450' y='860' text-anchor='middle' font-size='110' font-family='Georgia,serif' fill='#F5F1E6'>THE LAST</text>
+<text x='450' y='970' text-anchor='middle' font-size='110' font-family='Georgia,serif' fill='#D4AF37'>LIGHT</text>
+<text x='450' y='1050' text-anchor='middle' font-size='26' font-family='Arial' fill='#CFC7B2' letter-spacing='10'>COMING SOON</text>
+</svg>

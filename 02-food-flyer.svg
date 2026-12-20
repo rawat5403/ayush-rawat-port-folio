@@ -1,0 +1,18 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='1200' viewBox='0 0 900 1200'>
+<rect width='900' height='1200' fill='#FFF8EE'/>
+<rect x='0' y='0' width='900' height='420' fill='#D9482B'/>
+<circle cx='700' cy='300' r='220' fill='#F2C04A'/>
+<text x='70' y='120' font-size='28' font-family='Arial' fill='#FFE7C2' letter-spacing='10'>RESTAURANT OPENING</text>
+<text x='70' y='240' font-size='110' font-family='Arial Black,Arial' fill='#FFF8EE'>SPICY</text>
+<text x='70' y='350' font-size='110' font-family='Arial Black,Arial' fill='#FFE08A'>BIRYANI</text>
+<g transform='translate(700,320)'>
+  <ellipse cx='0' cy='40' rx='150' ry='45' fill='#F7E2B5'/>
+  <ellipse cx='0' cy='20' rx='150' ry='45' fill='#FFF1D0'/>
+  <path d='M-120 20 C-60 -60 60 -60 120 20' fill='#E8A93A'/>
+</g>
+<text x='70' y='560' font-size='54' font-family='Georgia,serif' fill='#6B2A12'>Authentic Taste, Fresh Ingredients</text>
+<text x='70' y='650' font-size='30' font-family='Arial' fill='#5A3A2A'>Dine In  -  Takeaway  -  Home Delivery</text>
+<text x='70' y='740' font-size='72' font-family='Arial Black,Arial' fill='#D9482B'>FLAT 30% OFF</text>
+<rect x='70' y='980' width='760' height='90' rx='8' fill='#6B2A12'/>
+<text x='450' y='1040' text-anchor='middle' font-size='30' font-family='Arial' fill='#FFF8EE'>Call: +91 8171681500  |  Delhi, India</text>
+</svg>
