@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayush Rawat | Graphic Designer Portfolio</title>
+  <meta name="description" content="Ayush Rawat - Fresher graphic designer portfolio showcasing branding, social media, posters, and visual design work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="logo" href="#home">AR<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact" class="btn btn-small">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Fresher Graphic Designer & Visual Creator</p>
+        <h1>Hi, I'm <span class="accent">Ayush Rawat</span>.<br>I design visuals that speak.</h1>
+        <p class="lead">
+          I’m a fresher graphic designer passionate about creating clean and creative visuals.
+          I design logos, social media posts, posters, and branding materials with fresh ideas and a strong willingness to learn and grow.
+        </p>
+        <div class="hero-actions">
+          <a href="#work" class="btn">View My Work</a>
+          <a href="#contact" class="btn btn-outline">Hire Me</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>30+</strong><span>Projects</span></div>
+          <div><strong>10+</strong><span>Happy Clients</span></div>
+          <div><strong>2+</strong><span>Years Experience</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <!-- Replace with your photo: <img src="images/profile.jpg" alt="Your Name"> -->
+            <div class="avatar-placeholder">
+              <span>AR</span>
+              <p>Add your photo</p>
+            </div>
+          </div>
+          <div class="profile-info">
+            <h3>Ayush Rawat</h3>
+            <p>Fresher Graphic Designer</p>
+            <div class="profile-tags">
+              <span>Branding</span>
+              <span>Social Media</span>
+              <span>Print</span>
+            </div>
+          </div>
+          <div class="available">
+            <span class="dot"></span> Available for freelance work
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK -->
+  <section class="section" id="work">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Selected Work</p>
+        <h2>Projects that show my style</h2>
+        <p class="section-sub">A collection of branding, social media, and print design projects. Replace these with your own work.</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+        <button class="filter-btn" data-filter="print">Print</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/01-coffee-brand-logo.svg" alt="Brew Haven Coffee Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Brew Haven Coffee Logo</h3>
+              <p class="project-desc">Coffee shop logo concept with a cup icon and warm brand feel.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/02-organic-leaf-logo.svg" alt="Pure Leaf Skincare Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Pure Leaf Skincare Logo</h3>
+              <p class="project-desc">Organic skincare logo using a leaf symbol and calm green palette.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/03-tech-startup-logo.svg" alt="Nexa Tech Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Nexa Tech Logo</h3>
+              <p class="project-desc">Modern tech startup logo with geometric hexagon mark.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/04-fashion-brand-logo.svg" alt="Auré Vogue Fashion Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Auré Vogue Fashion Logo</h3>
+              <p class="project-desc">Luxury fashion boutique monogram logo with premium look.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/05-restaurant-logo.svg" alt="Spice House Restaurant Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Spice House Restaurant Logo</h3>
+              <p class="project-desc">Indian restaurant logo with classic badge style and food icon.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/06-fitness-gym-logo.svg" alt="Iron Fit Gym Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Iron Fit Gym Logo</h3>
+              <p class="project-desc">Bold fitness brand logo with dumbbell mark and strong colors.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/07-real-estate-logo.svg" alt="Urban Nest Real Estate Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Urban Nest Real Estate Logo</h3>
+              <p class="project-desc">Real estate logo with house/building mark for a property brand.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/08-beauty-salon-logo.svg" alt="Bloom Beauty Salon Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Bloom Beauty Salon Logo</h3>
+              <p class="project-desc">Elegant beauty salon logo with soft feminine styling.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/09-photography-logo.svg" alt="Lenscraft Photography Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Lenscraft Photography Logo</h3>
+              <p class="project-desc">Photography studio logo designed around a camera lens mark.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="branding">
+          <div class="project-thumb thumb-img">
+            <img src="images/branding/10-travel-agency-logo.svg" alt="Happy Kids Toy Store Logo" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Branding</p>
+              <h3>Happy Kids Toy Store Logo</h3>
+              <p class="project-desc">Playful toy store branding concept with bright, friendly colors.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/01-food-instagram-post.svg" alt="Burger Promo Instagram Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Burger Promo Instagram Post</h3>
+              <p class="project-desc">Instagram promo creative for a burger offer (50% off).</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/02-fashion-sale-post.svg" alt="Sneaker Product Ad Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Sneaker Product Ad Post</h3>
+              <p class="project-desc">Product ad design for a sneaker launch with price and CTA.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/03-gym-motivation-post.svg" alt="Gym Membership Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Gym Membership Post</h3>
+              <p class="project-desc">Fitness gym joining post with strong typography and CTA.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/04-travel-offer-post.svg" alt="Maldives Travel Package Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Maldives Travel Package Post</h3>
+              <p class="project-desc">Travel package promo for Maldives with offer details.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/05-coffee-promo-post.svg" alt="Coffee Shop Offer Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Coffee Shop Offer Post</h3>
+              <p class="project-desc">Cafe social media post for Buy 1 Get 1 coffee offer.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/06-skincare-post.svg" alt="Skincare Serum Ad Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Skincare Serum Ad Post</h3>
+              <p class="project-desc">Product advertisement for Vitamin C serum (beauty brand).</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/07-digital-marketing-post.svg" alt="Headphones Product Ad Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Headphones Product Ad Post</h3>
+              <p class="project-desc">Electronic product ad for wireless headphones with pricing.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/08-real-estate-post.svg" alt="Furniture Sale Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Furniture Sale Post</h3>
+              <p class="project-desc">Home decor/furniture sale creative for social media promotion.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/09-music-night-post.svg" alt="Graphic Design Course Post" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Graphic Design Course Post</h3>
+              <p class="project-desc">Online course enrollment post for a graphic design class.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="social">
+          <div class="project-thumb thumb-img">
+            <img src="images/social/10-youtube-thumbnail.svg" alt="Smart Watch Product Ad" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Social Media</p>
+              <h3>Smart Watch Product Ad</h3>
+              <p class="project-desc">Smart watch product ad creative with features and price.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/01-music-event-poster.svg" alt="Night Beat Concert Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Night Beat Concert Poster</h3>
+              <p class="project-desc">Music concert poster with event details and ticket CTA.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/02-food-flyer.svg" alt="Spicy Biryani Restaurant Flyer" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Spicy Biryani Restaurant Flyer</h3>
+              <p class="project-desc">Restaurant opening food flyer with discount offer.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/03-business-flyer.svg" alt="Business Services Flyer" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Business Services Flyer</h3>
+              <p class="project-desc">Corporate flyer for branding and marketing services.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/04-sale-poster.svg" alt="Fashion Store Sale Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Fashion Store Sale Poster</h3>
+              <p class="project-desc">Fashion sale poster with discount and product categories.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/05-travel-poster.svg" alt="Goa Travel Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Goa Travel Poster</h3>
+              <p class="project-desc">Travel poster for Goa holiday package with pricing.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/06-gym-poster.svg" alt="No Pain No Gain Gym Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>No Pain No Gain Gym Poster</h3>
+              <p class="project-desc">Bold gym poster for membership promotion.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/07-movie-poster.svg" alt="The Last Light Movie Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>The Last Light Movie Poster</h3>
+              <p class="project-desc">Cinematic movie poster concept with dramatic theme.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/08-restaurant-menu-poster.svg" alt="Green Kitchen Menu Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Green Kitchen Menu Poster</h3>
+              <p class="project-desc">Restaurant menu poster showing items and prices.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/09-fashion-show-poster.svg" alt="Fashion Week Event Poster" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Fashion Week Event Poster</h3>
+              <p class="project-desc">Fashion week event poster with date, venue, and pass CTA.</p>
+            </div>
+          </div>
+        </article>
+        <article class="project-card" data-category="print">
+          <div class="project-thumb thumb-img">
+            <img src="images/print/10-product-promo-flyer.svg" alt="Noir Perfume Launch Flyer" loading="lazy">
+          </div>
+          <div class="project-meta">
+            <div>
+              <p class="project-cat">Print</p>
+              <h3>Noir Perfume Launch Flyer</h3>
+              <p class="project-desc">Luxury perfume product launch flyer with offer.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="work-note">Total 30 alag-alag design works add kiye gaye hain (10 Branding, 10 Social Media, 10 Print). Har design alag product/service ke liye hai. Sabhi files <code>images/</code> folder me hain.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section section-alt" id="about">
+    <div class="container about-grid">
+      <div class="about-visual">
+        <div class="about-box">
+          <div class="about-box-inner">
+            <p class="big-text">Design<br>with<br><span class="accent">purpose.</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="about-text">
+        <p class="eyebrow">About Me</p>
+        <h2>A fresher designer with creative ideas and passion</h2>
+        <p>
+          I’m a fresher graphic designer with a passion for visual design and creativity. I enjoy creating logos, social media creatives, posters, and brand designs that look modern and meaningful.
+        </p>
+        <p>
+          I have worked on multiple practice projects to improve my skills in layout, color, and typography. I’m always eager to learn new design trends and tools, and I’m looking for opportunities to work on real projects where I can contribute and grow as a designer.
+        </p>
+        <div class="tools">
+          <h4>Tools I use</h4>
+          <div class="tool-tags">
+            <span>Adobe Photoshop</span>
+            <span>Adobe Illustrator</span>
+            <span>Canva</span>
+            <span>Figma</span>
+            <span>CorelDRAW</span>
+            <span>After Effects</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Services</p>
+        <h2>What I can do for you</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">01</div>
+          <h3>Logo & Branding</h3>
+          <p>Unique logos and brand identities that make your business memorable and professional.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">02</div>
+          <h3>Social Media Design</h3>
+          <p>Creative posts, stories, banners, and ads designed to grab attention and grow your brand.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">03</div>
+          <h3>Print Design</h3>
+          <p>Posters, flyers, brochures, business cards, and other print materials with clean layouts.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">04</div>
+          <h3>Thumbnail & Digital</h3>
+          <p>YouTube thumbnails, web banners, and digital creatives that stand out online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-text">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's work together</h2>
+        <p>Have a project in mind or need a design? Send me a message and I'll get back to you.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <a href="mailto:ra5403677@gmail.com">ra5403677@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Phone / WhatsApp</span>
+            <a href="tel:+918171681500">+91 8171681500</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Location</span>
+            <p>Delhi, India</p>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="mailto:ra5403677@gmail.com" class="social-link" aria-label="Email">Email</a>
+          <a href="tel:+918171681500" class="social-link" aria-label="Call">Call</a>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <label>
+            <span>Your Name</span>
+            <input type="text" name="name" placeholder="Enter your name" required />
+          </label>
+          <label>
+            <span>Your Email</span>
+            <input type="email" name="email" placeholder="Enter your email" required />
+          </label>
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </label>
+          <button type="submit" class="btn btn-full">Send Message</button>
+          <p class="form-note" id="formNote">This demo form opens your email app. You can connect it to a real form service later.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 Ayush Rawat. All rights reserved.</p>
+      <a href="#home" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
